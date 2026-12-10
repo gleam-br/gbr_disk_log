@@ -1,4 +1,3 @@
-////
 //// 💽 GBR Disk Log: A Type-Safe wrapper for Erlang's `disk_log`.
 ////
 //// - Ref. https://www.erlang.org/doc/apps/kernel/disk_log.html
