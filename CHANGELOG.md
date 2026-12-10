@@ -5,17 +5,30 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.1.2] - 2026-12-10
 
 ### Added
 - Add: Pequenos ajustes somente by @salespaulo
 
 ### Changed
+- 1.1.2 ajustes e break changes de melhorias nos tipos e inclusao de maior suporte complaince com modulo erlang 'disk_log' by @salespaulo
+- Implementando o que faltava e melhorando o código e testes by @salespaulo
+- Update changelog by @github-actions[bot]
 - Merge branch 'main' of github.com:gleam-br/gbr_disk_log by @salespaulo
 - Update changelog by @github-actions[bot]
 - Merge branch 'main' of github.com:gleam-br/gbr_disk_log by @salespaulo
 - Update changelog by @github-actions[bot]
 - Upgrade gh action/checkout@6 by @salespaulo
+
+### Fixed
+- Git action test.yml by @salespaulo
+- Git action test.yml by @salespaulo
+- Format by @salespaulo
+- Gleam.toml gleam version by @salespaulo
+- CI GH Actions test.yml, try 2 by @salespaulo
+- CI GH Actions test.yml, try 2 by @salespaulo
+- CI GH Actions test.yml by @salespaulo
+- Correção do gh actions by @salespaulo
 
 ### Removed
 - Remove english docs by @salespaulo
@@ -58,7 +71,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## New Contributors
 * @salespaulo made their first contribution
-[unreleased]: https://github.com/gleam-br/gbr_disk_log/compare/v1.1.1..HEAD
+[1.1.2]: https://github.com/gleam-br/gbr_disk_log/compare/v1.1.1..v1.1.2
 [1.1.1]: https://github.com/gleam-br/gbr_disk_log/compare/v1.1.0..v1.1.1
 [1.1.0]: https://github.com/gleam-br/gbr_disk_log/compare/v1.0.0..v1.1.0
 
