@@ -1,6 +1,6 @@
 name = "gbr_disk_log"
 version = "1.2.1"
-gleam = ">= 1.18.0"
+
 description = "GBR: Gleam wrapper Erlang disk_log"
 repository = { type = "github", user = "gleam-br", repo = "gbr_disk_log" }
 licences = ["Apache-2.0"]
